@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "942843426600",
+    "project_id": "uilover-onlineshop-662e5",
+    "storage_bucket": "uilover-onlineshop-662e5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:942843426600:android:dd178db563825cc5a0821d",
+        "android_client_info": {
+          "package_name": "com.example.onlineshop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDin_sOjMPLD5PoJuggJoFXiP2BVGbTDDg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
